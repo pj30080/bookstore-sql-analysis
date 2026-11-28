@@ -4,14 +4,14 @@ A hands-on SQL project that analyzes bookstore data using joins, aggregations, a
 
 ## 📂 Project Files
 
-| File                                   | Description                                       |
-| -------------------------------------- | ------------------------------------------------- |
-| `Books.csv`                          | Book details (title, author, genre, price, stock) |
-| `Customers.csv`                      | Customer details (name, city, country)            |
-| `Orders.csv`                         | Order records (customer, book, quantity, amount)  |
-| `SQL – Project Questions.sql`       | Practice questions                                |
-| `SQL – Project on SQL - SOLVED.sql` | Solved queries                                    |
-| `SQL Project Questions Day 30.pdf`   | Question reference sheet                          |
+| File | Description |
+|------|-------------|
+| `Books.csv` | Book details (title, author, genre, price, stock) |
+| `Customers.csv` | Customer details (name, city, country) |
+| `Orders.csv` | Order records (customer, book, quantity, amount) |
+| `SQL – Project Questions.sql` | Practice questions |
+| `SQL – Project on SQL - SOLVED.sql` | Solved queries |
+| `SQL Project Questions Day 30.pdf` | Question reference sheet |
 
 ## 🛠️ Skills Used
 
